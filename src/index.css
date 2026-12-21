@@ -29,6 +29,16 @@
   }
 
   body {
-    @apply bg-white text-slate-900 dark:bg-slate-950 dark:text-slate-100;
+    @apply bg-white text-slate-900 transition-colors duration-150 dark:bg-slate-950 dark:text-slate-100;
   }
+}
+
+/* Subtle inline code refinement inside prose containers */
+.prose :where(code):not(:where([class~='not-prose'], [class~='not-prose'] *, pre code)) {
+  @apply rounded-md border border-slate-200 bg-slate-100 px-1.5 py-0.5 font-mono text-[0.85em] font-medium text-slate-800 dark:border-slate-800 dark:bg-slate-900 dark:text-slate-200;
+}
+
+.prose :where(code):not(:where([class~='not-prose'], [class~='not-prose'] *))::before,
+.prose :where(code):not(:where([class~='not-prose'], [class~='not-prose'] *))::after {
+  content: none;
 }
