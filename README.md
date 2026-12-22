@@ -2,7 +2,7 @@
 
 A modern, minimalist documentation portal template built with **React**, **TypeScript**, **Vite**, and **Tailwind CSS v4**. Designed for fast setup, crisp typography, and zero-flash dark mode.
 
-> **Live Demo:** `[Live Demo URL — Coming Soon]`
+> **Live Demo:** `https://stellar-ui-docs-pro.pages.dev`
 
 ## Features
 
@@ -63,4 +63,4 @@ Need a complete, production-ready documentation system for a commercial product 
 - **Auto-Generated Table of Contents:** Sticky right-hand outline with active section tracking as you scroll.
 - **5 Complete Showcase Pages:** `Introduction`, `Quick Start`, `Theming`, `Components`, and `API Reference`.
 
-> **Get Stellar UI Pro:** `[Pro Storefront Link — Coming Soon]`
+> **Get Stellar UI Pro:** `https://luccasales.gumroad.com/l/stellar-ui-pro`
