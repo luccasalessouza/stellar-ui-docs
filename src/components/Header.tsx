@@ -36,7 +36,7 @@ export function Header({ isSidebarOpen, onOpenSidebar, onSelectHome }: HeaderPro
             <span className="flex h-8 w-8 items-center justify-center rounded-lg bg-primary-600 text-white shadow-xs transition-colors group-hover:bg-primary-500 dark:bg-primary-500 dark:group-hover:bg-primary-400">
               <Sparkles className="h-4 w-4" aria-hidden="true" />
             </span>
-            <span className="text-base font-semibold tracking-tight text-slate-900 dark:text-white">
+            <span className="text-base font-semibold tracking-tight text-slate-900 dark:text-white ">
               Stellar UI
             </span>
             <span className="rounded-full border border-primary-200 bg-primary-50 px-2 py-0.5 text-[11px] font-medium text-primary-700 dark:border-primary-800/80 dark:bg-primary-950/70 dark:text-primary-300">
